@@ -80,3 +80,48 @@ Use apenas dados fictícios em uma máquina confiável. Sirva exclusivamente a p
 O painel usa hashes de senha, consultas parametrizadas e tokens CSRF nos formulários de cadastro, login e ações do painel. A API e o SMTP locais não exigem autenticação nem usam TLS. Outros processos locais podem acessar as mensagens. Não exponha as portas à rede nem use esta configuração em produção.
 
 O arquivo `.gitignore` exclui bancos, ambientes virtuais, logs e arquivos de configuração local. Revise os arquivos selecionados antes de cada commit.
+
+
+## Desenvolvimento com inteligência artificial
+
+O FakeID foi desenvolvido como um projeto acadêmico e de portfólio, com o objetivo de facilitar testes de software sem utilizar dados pessoais reais.
+
+Durante o desenvolvimento, utilizei ChatGPT e Codex como ferramentas de apoio para:
+
+- Planejamento da arquitetura do sistema.
+- Desenvolvimento e integração entre PHP e Python.
+- Criação e aprimoramento da interface.
+- Implementação de autenticação e controle de usuários.
+- Identificação e correção de erros.
+- Testes funcionais e revisão de segurança.
+
+Minha participação envolveu a definição dos requisitos, decisões sobre funcionalidades, validação das implementações e execução de testes no ambiente local.
+
+## Demonstração do sistema
+
+### Dashboard
+![Dashboard](screenshots/Dashborad.PNG)
+
+### Tela de login
+![Login](screenshots/Login.PNG)
+
+### Geração individual de dados sintéticos
+![Individual](screenshots/Individual.PNG)
+
+### Geração de dados em massa
+![Geração em massa](screenshots/Massa.png)
+
+### Simulação e gerenciamento de mensagens
+![Mensagens](screenshots/Mensagens.PNG)
+
+### Tema escuro
+![Tema escuro](screenshots/Tema-Escuro.PNG)
+
+## Autor
+
+**Gabriel Krutsch da Silva**
+
+Estudante de Engenharia de Software e profissional de Tecnologia da Informação.
+
+Projeto desenvolvido com apoio de inteligência artificial, destinado exclusivamente a ambientes locais de desenvolvimento e testes.
+
